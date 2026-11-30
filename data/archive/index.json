@@ -1,13 +1,23 @@
 {
-  "generatedAt": "2026-11-29T14:46:12+08:00",
+  "generatedAt": "2026-11-30T15:29:29+08:00",
   "types": {
     "daily": {
       "periodLabel": "近 24 小时飙升榜",
       "dir": "data/daily",
-      "count": 53,
-      "latest": "2026-11-29",
+      "count": 54,
+      "latest": "2026-11-30",
       "oldest": "2026-10-08",
       "files": [
+        {
+          "name": "2026-11-30",
+          "file": "data/daily/2026-11-30.json",
+          "date": "2026-11-30",
+          "count": 100,
+          "rangeStart": "2026-11-29T07:29:29Z",
+          "rangeEnd": "2026-11-30T07:29:29Z",
+          "updatedAt": "2026-11-30T15:29:29+08:00",
+          "revisions": 0
+        },
         {
           "name": "2026-11-29",
           "file": "data/daily/2026-11-29.json",
@@ -543,10 +553,20 @@
     "weekly": {
       "periodLabel": "上周飙升榜",
       "dir": "data/weekly",
-      "count": 8,
-      "latest": "2026-11-23",
+      "count": 9,
+      "latest": "2026-11-30",
       "oldest": "2026-10-08",
       "files": [
+        {
+          "name": "2026-11-30",
+          "file": "data/weekly/2026-11-30.json",
+          "date": "2026-11-30",
+          "count": 100,
+          "rangeStart": "2026-11-23T00:00:00Z",
+          "rangeEnd": "2026-11-29T23:59:59Z",
+          "updatedAt": "2026-11-30T15:29:29+08:00",
+          "revisions": 0
+        },
         {
           "name": "2026-11-23",
           "file": "data/weekly/2026-11-23.json",
@@ -662,10 +682,9 @@
   "snapshots": {
     "dir": "data/snapshots",
     "count": 40,
-    "latest": "2026-11-29",
+    "latest": "2026-11-30",
     "keep": 40,
     "files": [
-      "2026-10-21",
       "2026-10-22",
       "2026-10-23",
       "2026-10-24",
@@ -704,7 +723,8 @@
       "2026-11-26",
       "2026-11-27",
       "2026-11-28",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-11-30"
     ]
   }
 }
