@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T13:58:31Z",
+  "generatedAt": "2026-12-11T14:32:12Z",
   "provider": "abacus.jasoncameron.dev",
   "namespace": "jaredniu-github-rank-pages",
   "note": "visits 是当天页面访问量；daily/weekly/monthly 是各榜期被查看的次数（含首屏与页内切榜，故三者之和 ≥ visits）。日期按北京时间（UTC+8）切。",
@@ -429,10 +429,17 @@
     },
     {
       "date": "2026-12-10",
-      "visits": 6,
-      "daily": 3,
+      "visits": 7,
+      "daily": 6,
       "weekly": 3,
       "monthly": 2
+    },
+    {
+      "date": "2026-12-11",
+      "visits": 10,
+      "daily": 11,
+      "weekly": 2,
+      "monthly": 5
     }
   ]
 }
