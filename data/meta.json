@@ -4,7 +4,7 @@
     "weekly": 100,
     "monthly": 100
   },
-  "updatedAt": "2026-12-30T13:45:47+08:00",
+  "updatedAt": "2026-12-31T13:47:40+08:00",
   "generator": "fetch_top100.py",
   "source": "https://github.com/trending",
   "periods": [
@@ -18,19 +18,19 @@
   "tagCounts": {
     "daily": {
       "ai": 51,
-      "agent": 49,
-      "media": 15,
-      "devtool": 13,
+      "agent": 46,
+      "media": 16,
+      "web": 15,
       "llm": 13,
-      "web": 12,
-      "cli": 11,
-      "security": 7,
-      "mobile": 5,
-      "data": 4,
-      "database": 2,
-      "game": 2,
-      "devops": 1,
-      "docs": 1
+      "devtool": 12,
+      "cli": 8,
+      "mobile": 7,
+      "security": 5,
+      "game": 4,
+      "data": 3,
+      "database": 3,
+      "docs": 2,
+      "devops": 1
     },
     "weekly": {
       "ai": 49,
