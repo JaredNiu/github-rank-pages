@@ -1,13 +1,23 @@
 {
-  "generatedAt": "2026-12-31T13:47:40+08:00",
+  "generatedAt": "2027-01-01T14:08:54+08:00",
   "types": {
     "daily": {
       "periodLabel": "近 24 小时飙升榜",
       "dir": "data/daily",
-      "count": 84,
-      "latest": "2026-12-31",
+      "count": 85,
+      "latest": "2027-01-01",
       "oldest": "2026-10-08",
       "files": [
+        {
+          "name": "2027-01-01",
+          "file": "data/daily/2027-01-01.json",
+          "date": "2027-01-01",
+          "count": 100,
+          "rangeStart": "2026-12-31T06:08:54Z",
+          "rangeEnd": "2027-01-01T06:08:54Z",
+          "updatedAt": "2027-01-01T14:08:54+08:00",
+          "revisions": 0
+        },
         {
           "name": "2026-12-31",
           "file": "data/daily/2026-12-31.json",
@@ -992,10 +1002,20 @@
     "monthly": {
       "periodLabel": "上月飙升榜",
       "dir": "data/monthly",
-      "count": 3,
-      "latest": "2026-11",
+      "count": 4,
+      "latest": "2026-12",
       "oldest": "2026-09",
       "files": [
+        {
+          "name": "2026-12",
+          "file": "data/monthly/2026-12.json",
+          "date": "2026-12",
+          "count": 100,
+          "rangeStart": "2026-12-01T00:00:00Z",
+          "rangeEnd": "2026-12-31T23:59:59Z",
+          "updatedAt": "2027-01-01T14:08:54+08:00",
+          "revisions": 0
+        },
         {
           "name": "2026-11",
           "file": "data/monthly/2026-11.json",
@@ -1032,10 +1052,9 @@
   "snapshots": {
     "dir": "data/snapshots",
     "count": 40,
-    "latest": "2026-12-31",
+    "latest": "2027-01-01",
     "keep": 40,
     "files": [
-      "2026-11-20",
       "2026-11-21",
       "2026-11-22",
       "2026-11-23",
@@ -1074,7 +1093,8 @@
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-01"
     ]
   }
 }
