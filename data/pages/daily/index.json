@@ -1,24 +1,24 @@
 {
   "period": "daily",
   "periodLabel": "近 24 小时飙升榜",
-  "updatedAt": "2027-01-01T14:08:54+08:00",
+  "updatedAt": "2027-01-02T13:38:04+08:00",
   "pageSize": 6,
   "totalPages": 17,
   "total": 100,
   "tagCounts": {
-    "ai": 49,
-    "agent": 41,
-    "media": 16,
+    "ai": 51,
+    "agent": 46,
+    "media": 15,
     "llm": 14,
-    "devtool": 13,
-    "web": 11,
-    "cli": 7,
-    "mobile": 6,
+    "web": 12,
+    "mobile": 10,
+    "cli": 9,
+    "devtool": 9,
+    "security": 5,
     "data": 4,
-    "security": 4,
-    "game": 3,
     "devops": 2,
-    "docs": 2,
-    "database": 1
+    "game": 2,
+    "database": 1,
+    "docs": 1
   }
 }
